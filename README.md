@@ -2,4 +2,4 @@
 
 ---
 
-# IS107 - Laboratory Work 2 - Laboratory Work 2 End-to-End Data Analytics in Power BI: From Data Cleaning to DAX Insights
+# IS107 - Laboratory Work 2 - End-to-End Data Analytics in Power BI: From Data Cleaning to DAX Insights
